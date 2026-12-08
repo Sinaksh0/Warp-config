@@ -1,6 +1,6 @@
 #profile-title: 🧑‍💻 Multi Location (KSH) 🔥
 #profile-update-interval: 1
-#subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=1796826600
+#subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=1799505000
 {
   "outbounds": [
     {
