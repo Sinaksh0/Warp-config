@@ -5,7 +5,7 @@
   "outbounds": [
     {
       "type": "vmess",
-      "tag": "\ud83c\uddfA\ud83c\uddf8US\ud83d\ude80Benyamin\uD83D\uDEE1\uFE0F",
+      "tag": "\ud83c\uddfA\ud83c\uddf8US\ud83d\ude80Family\uD83D\uDEE1\uFE0F",
       "detour": "\ud83c\uddee\ud83c\uddf7IR\ud83d\ude80YourIP\uD83D\uDEE1\uFE0F",
       "server": "38.91.107.49",
       "server_port": 18000,
@@ -16,7 +16,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "\ud83c\uddf3\ud83c\uddf1NL\ud83d\ude80Benyamin\uD83D\uDEE1\uFE0F",
+      "tag": "\ud83c\uddf3\ud83c\uddf1NL\ud83d\ude80Family\uD83D\uDEE1\uFE0F",
       "detour": "\ud83c\uddee\ud83c\uddf7IR\ud83d\ude80YourIP\uD83D\uDEE1\uFE0F",
       "server": "151.241.19.29",
       "server_port": 19999,
@@ -25,8 +25,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "\ud83c\uddeb\ud83c\uddf7FR\ud83d\ude80Benya
-min\uD83D\uDEE1\uFE0F",
+      "tag": "\ud83c\uddeb\ud83c\uddf7FR\ud83d\ude80Family\uD83D\uDEE1\uFE0F",
       "detour": "\ud83c\uddee\ud83c\uddf7IR\ud83d\ude80YourIP\uD83D\uDEE1\uFE0F",
       "server": "167.17.64.27",
       "server_port": 19999,
@@ -35,7 +34,7 @@ min\uD83D\uDEE1\uFE0F",
     },
     {
       "type": "shadowsocks",
-      "tag": "\ud83c\udde8\ud83c\uddedCH\ud83d\ude80Benyamin\uD83D\uDEE1\uFE0F",
+      "tag": "\ud83c\udde8\ud83c\uddedCH\ud83d\ude80Family\uD83D\uDEE1\uFE0F",
       "detour": "\ud83c\uddee\ud83c\uddf7IR\ud83d\ude80YourIP\uD83D\uDEE1\uFE0F",
       "server": "186.190.215.251",
       "server_port": 19999,
@@ -44,7 +43,7 @@ min\uD83D\uDEE1\uFE0F",
     },
     {
       "type": "vmess",
-      "tag": "\ud83c\uddf8\ud83c\uddeaSE\ud83d\ude80Benyamin\uD83D\uDEE1\uFE0F",
+      "tag": "\ud83c\uddf8\ud83c\uddeaSE\ud83d\ude80Family\uD83D\uDEE1\uFE0F",
       "detour": "\ud83c\uddee\ud83c\uddf7IR\ud83d\ude80YourIP\uD83D\uDEE1\uFE0F",
       "server": "138.199.55.230",
       "server_port": 1270,
@@ -75,7 +74,8 @@ min\uD83D\uDEE1\uFE0F",
       "noise":       {
         "fake_packet":         {
           "count": "5-10",
-          "size": "5-10"
+          "size": "5-10",
+          "delay": ""
         }
       },
       "mode": "masque",
