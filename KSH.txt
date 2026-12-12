@@ -4,6 +4,28 @@
 {
   "outbounds": [
     {
+      "type": "vless",
+      "tag": "🇺🇸US\ud83d\ude80YourIP\uD83D\uDEE1\uFE0F",
+      "server": "hcaptcha.com",
+      "server_port": 2096,
+      "uuid": "459bde75-738a-4941-a405-160f00000004",
+      "tls": {
+        "enabled": true,
+        "server_name": "shield-sky-648.shrqysyna-b62.workers.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/eyJqdW5rIjoiYnFJeDV4NlJ3TDEiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W10sInJlbGF5SWR4Ijo0fQ==",
+        "headers": {
+          "Host": "shield-sky-648.shrqysyna-b62.workers.dev"
+        }
+      }
+    },
+    {
       "type": "shadowsocks",
       "tag": "\ud83c\uddee\ud83c\uddf9IT\ud83d\ude80KSH\uD83D\uDEE1\uFE0F",
       "detour": "\ud83c\uddee\ud83c\uddf7IR\ud83d\ude80YourIP\uD83D\uDEE1\uFE0F",
