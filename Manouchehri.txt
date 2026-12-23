@@ -1,5 +1,5 @@
 #profile-title: base64:8J+ZiEludGVyTWlsYW7wn6So
-#profile-update-interval: 1
+#profile-update-interval: 12
 #subscription-userinfo: upload=0; download=1000000000; total=10737418240000000; expire=10829272882
 {
   "outbounds": [
@@ -16,53 +16,30 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "\ud83c\uddf3\ud83c\uddf1NL\ud83d\ude80Manouchehri\uD83D\uDEE1\uFE0F",
+      "tag": "\ud83c\udde9\ud83c\uddeaDE\ud83d\ude80Manouchehri\uD83D\uDEE1\uFE0F",
       "detour": "\ud83c\uddee\ud83c\uddf7IR\ud83d\ude80YourIP\uD83D\uDEE1\uFE0F",
-      "server": "151.241.19.29",
+      "server": "64.204.147.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
-      "tag": "\ud83c\uddee\ud83c\uddf9IT\ud83d\ude80Manouchehri\uD83D\uDEE1\uFE0F",
+      "type": "shadowsocks",
+      "tag": "\ud83c\uddea\ud83c\uddf8ES\ud83d\ude80Manouchehri\uD83D\uDEE1\uFE0F",
       "detour": "\ud83c\uddee\ud83c\uddf7IR\ud83d\ude80YourIP\uD83D\uDEE1\uFE0F",
-      "server": "82.118.16.187",
-      "server_port": 443,
-      "uuid": "dc2259c4-388e-4285-ba18-df619b6672b6",
-      "flow": "xtls-rprx-vision",
-      "tls":       {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls":         {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality":         {
-          "enabled": true,
-          "public_key": "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU",
-          "short_id": "cd6065902eea7a02"
-        }
-      },
-      "packet_encoding": "xudp"
+      "server": "93.177.115.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
-      "tag": "\ud83c\uddeb\ud83c\uddf7FR\ud83d\ude80Manouchehri\uD83D\uDEE1\uFE0F",
+      "type": "shadowsocks",
+      "tag": "\ud83c\udde8\ud83c\uddffCZ\ud83d\ude80Manouchehri\uD83D\uDEE1\uFE0F",
       "detour": "\ud83c\uddee\ud83c\uddf7IR\ud83d\ude80YourIP\uD83D\uDEE1\uFE0F",
-      "tcp_fast_open": true,
-      "server": "138.124.70.41",
-      "server_port": 14430,
-      "uuid": "6cc745e3-4eb9-46c8-a4a1-85dee7b87edc",
-      "transport":       {
-        "type": "ws",
-        "path": "/vless",
-        "headers":         {
-          "Host": "138.124.70.41"
-        },
-        "early_data_header_name": "Sec-WebSocket-Protocol"
-      },
-      "packet_encoding": "xudp"
+      "server": "152.233.16.130",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "shadowsocks",
@@ -75,32 +52,27 @@
   ],
   "endpoints": [
     {
-      "type": "wireguard",
+      "type": "warp",
       "tag": "\ud83c\uddee\ud83c\uddf7IR\ud83d\ude80YourIP\uD83D\uDEE1\uFE0F",
-      "mtu": 1280,
-      "address": "172.16.0.2/32",
-      "private_key": "iHxYw9xGOue6FKUtLxayIEk5nqe8bstSQRyC8gisOGI=",
-      "peers":       [
-        {
-          "address": "8.6.112.206",
-          "port": 3854,
-          "public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
-          "allowed_ips":           [
-            "0.0.0.0/0",
-            "::/0"
-          ],
-          "persistent_keepalive_interval": 5,
-          "reserved": "+VJD"
-        }
-      ],
+      "unique_identifier": "aether-73c730cbb2d0-masque",
+      "server": "",
       "noise":       {
         "fake_packet":         {
-          "enabled": true,
-          "count": "5-5",
+          "count": "5-10",
           "size": "5-10",
-          "delay": "2-5",
-          "mode": "auto"
+          "delay": ""
         }
+      },
+      "mode": "masque",
+      "masque":       {
+        "enabled": true,
+        "vhttp": "h2",
+        "server_name": "www.cloudflare.com"
+      },
+      "mtu": 1280,
+      "scanner":       {
+        "enabled": true,
+        "search_noise": true
       }
     }
   ]
