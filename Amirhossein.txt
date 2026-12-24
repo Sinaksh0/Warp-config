@@ -61,37 +61,11 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "\uD83E\uDDD1\u200D\uD83D\uDCBBDEVELOPED-BY-SINA-KSH\u26a1\ufe0f",
+      "tag": "\ud83c\uddee\ud83c\uddf7IR\ud83d\ude80YourIP\uD83D\uDEE1\uFE0F",
       "server": "127.0.0.1",
       "server_port": 8080,
       "method": "none",
       "password": "bcaacba-caba-aabc-badc-bcbccbbacaaa"
-    }
-  ],
-  "endpoints": [
-    {
-      "type": "warp",
-      "tag": "\ud83c\uddee\ud83c\uddf7IR\ud83d\ude80YourIP\uD83D\uDEE1\uFE0F",
-      "unique_identifier": "aether-73c730cbb2d0-masque",
-      "server": "",
-      "noise":       {
-        "fake_packet":         {
-          "count": "5-10",
-          "size": "5-10",
-          "delay": ""
-        }
-      },
-      "mode": "masque",
-      "masque":       {
-        "enabled": true,
-        "vhttp": "h2",
-        "server_name": "www.cloudflare.com"
-      },
-      "mtu": 1408,
-      "scanner":       {
-        "enabled": true,
-        "search_noise": true
-      }
     }
   ]
 }
