@@ -37,6 +37,8 @@
       "mtu": 1500,
       "mode": "tls",
       "network": "udp",
+      "username": "",
+      "password": "",
       "tls":       {
         "certificate":         [
           "-----BEGIN CERTIFICATE-----",
