@@ -1,0 +1,122 @@
+{
+  "outbounds": [
+    {
+      "type": "shadowsocks",
+      "tag": "🇬🇧ss-GB",
+      "server": "172.99.190.64",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇭[openproxylist.com] ss-CH",
+      "server": "186.190.215.171",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇸[openproxylist.com] ss-US",
+      "server": "38.99.82.25",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    }
+  ],
+  "endpoints":   [
+    {
+      "type": "openvpn-client",
+      "tag": "172.15.0.1 § 0",
+      "server": "172.15.0.1",
+      "server_port": 7003,
+      "mtu": 1500,
+      "mode": "tls",
+      "network": "udp",
+      "tls":       {
+        "certificate":         [
+          "-----BEGIN CERTIFICATE-----",
+          "MIIDDDCCAfSgAwIBAgIIe4WDSP9xlfYwDQYJKoZIhvcNAQELBQAwDTELMAkGA1UE",
+          "AwwCQ0EwHhcNMjUwNjEwMTAyMjAwWhcNMzUwNjA4MTAyMjAwWjANMQswCQYDVQQD",
+          "DAJDQTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALqeD3cnQSU2/XNP",
+          "iFzXMaWpnrzaqnoXR+RUvHmrTaMtkfMZq2kpe6b3HQBU3T4erVYzbmCY7HNbICfa",
+          "mPkEQ17qFIjDU7yA5OvkMBIg0wSBogoRuVjEFMlERBYju3MYs8YWux4Ulz615lnV",
+          "0rRCPkbmrM23yvvi5cbGOhp/5jWwFZOi4WW5v8H1vtTykym2zIwDFM5+K8g8bD7v",
+          "xfPTddMeeXc8KAB+6Pceg5Qpd9MASL3Rh9aOZxhMKYizI9LM2BP6YJOZJeqILG/7",
+          "ev19C0pcsdqlk5FQJKUaTXHQD3FW6UZ2zTWPUvvr7m9QbdLL9KOND/h7GOiD5TNu",
+          "w5DAxqkCAwEAAaNwMG4wDwYDVR0TAQH/BAUwAwEB/zAOBgNVHQ8BAf8EBAMCAQYw",
+          "HQYDVR0OBBYEFGruhaepPzlDVLpumRu/KJLB6SmvMCwGA1UdHwQlMCMwIaAfoB2G",
+          "G2h0dHA6Ly8xNzIuMTUuMC4xL2NybC8xLmNybDANBgkqhkiG9w0BAQsFAAOCAQEA",
+          "NUjpRmB6ywZJb3Oi7jPwv4qdWo4mEcD4wLbKhLReaGu9hdwbgClXREworkyhipT0",
+          "CaVKvZT8D26yEYyzSZnwG5bHAgZRM998vXQl6kht9LTwV4G2dGVCSUDrM/oQgBBS",
+          "ek3PiIDDjynq5e6JNJg3lWSj8UCC60BOJiO7AFARkFgZShbI9x40AuILiNz8nGan",
+          "moZp8Mm0Foiv2trEh0XnX6+r/xubCnAsbiuneD+Y/47Nty+EgMQ89DuqTtMqMzUY",
+          "bI9umK6N2vjZNfNQZzxwbZIoQgzfzRgoXO9kHJwqELnFkNgrtG84SQEEBTJypX37",
+          "BA64JbDmzUwNultUr3Mctw==",
+          "-----END CERTIFICATE-----"
+        ],
+        "client_certificate":         [
+          "-----BEGIN CERTIFICATE-----",
+          "MIIC9zCCAd+gAwIBAgIIcCSDBrXdo4kwDQYJKoZIhvcNAQELBQAwDTELMAkGA1UE",
+          "AwwCQ0EwHhcNMjUwNjEwMTAyMjExWhcNMzUwNjA4MTAyMjExWjARMQ8wDQYDVQQD",
+          "DAZDbGllbnQwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQC4y5VQ8/0b",
+          "A17qtCIROuCLcfEWa/Mxd0wpxLmIEpYj/epZO5a4FCx/RIuH6Lf9GTLWnUt/gcGc",
+          "Rnq4fDyYrqrlUZVOqTudXeUZTaWZWV+5YuLTFByLtTskvpS6WRPCCuzgqeZsjwZe",
+          "0T6T2zueULX+T7pLZsFkZkfB+AQRjGW5rVUx2dBIbzQoILRujH9JQENNvrtsZ3Uv",
+          "N5A/XbJX1aEz7Bs8ZNtyqQRbIQObg+9d+/FWwO5ngSDS1hM/ZkIWAm4DqOd/Im9M",
+          "DAfPAuT5mU0ccKkGqUftiZbnSXlaM7fNI+b9LkCHnU2FMcXDCB08WWmGGUuiss+p",
+          "5MDA+Jmzq7otAgMBAAGjVzBVMBMGA1UdJQQMMAoGCCsGAQUFBwMCMB0GA1UdDgQW",
+          "BBQn8kskHRj1oSQibq7/Zdmz8VCTITAfBgNVHSMEGDAWgBRq7oWnqT85Q1S6bpkb",
+          "vyiSwekprzANBgkqhkiG9w0BAQsFAAOCAQEArhIU/PS1mhYPFz+C2JomQOCmOoQa",
+          "wS4pZ0sYJCSNcr1cBgHaoXHN1sY0rGMNmAfysqSduBJRFfa8oarX4vTV5bdJzn4B",
+          "wjbE7L2FSQ+w5TGgNOHXgvxmDKR80WnhNR+ut1bXB3G4L8cEg8b8cyq/XWxFHzVn",
+          "/OMmH+ZeWkZPJLTIoYZraZ5e1Ld2fdp3L2OXv143MOeVxyprhcONtRQETEQvCePd",
+          "BLnwMPm5ZMKVuXwrkL24iAogDHkpahiNQ1JbmT5h1xNvUXyDHrMj05IgfnorKHt5",
+          "pFE7rFkd+Tt/VQKLZoAmRkBoiqTF4iVEjiLmuPkgLynKdHUTXlYcUg/qQA==",
+          "-----END CERTIFICATE-----"
+        ],
+        "client_key":         [
+          "-----BEGIN PRIVATE KEY-----",
+          "MIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC4y5VQ8/0bA17q",
+          "tCIROuCLcfEWa/Mxd0wpxLmIEpYj/epZO5a4FCx/RIuH6Lf9GTLWnUt/gcGcRnq4",
+          "fDyYrqrlUZVOqTudXeUZTaWZWV+5YuLTFByLtTskvpS6WRPCCuzgqeZsjwZe0T6T",
+          "2zueULX+T7pLZsFkZkfB+AQRjGW5rVUx2dBIbzQoILRujH9JQENNvrtsZ3UvN5A/",
+          "XbJX1aEz7Bs8ZNtyqQRbIQObg+9d+/FWwO5ngSDS1hM/ZkIWAm4DqOd/Im9MDAfP",
+          "AuT5mU0ccKkGqUftiZbnSXlaM7fNI+b9LkCHnU2FMcXDCB08WWmGGUuiss+p5MDA",
+          "+Jmzq7otAgMBAAECggEBAIjPN8lKCT1hfnjWSU5mP20dOvZ1jwM1Je7aVNz3na4h",
+          "wsizQ/8d+F90WLSSxvwbFrcqloVchAD1cM96MsZ6scy6XIZy5c64f+7+vDXOo/60",
+          "xeatQgDweEvYyHU5k1YaDoq5Xf1K2dWCpgiCyx2G9WXEktBVz6FL0543xpNTVNBj",
+          "ztWxmUh+hHNh2KUdykSVz41ufdSV81tC69aPynUTgbMLjL6n7x1CoCeGj4sIgBB5",
+          "bbiPHCyPmweKdKzDNnwnqg1WaCdaFAa/HNxkEknNjfpm4YRtqv4htoRaMM6gCaoe",
+          "MNqULLOmZ6SgzcNrCP26ici/npWAsXLr0cttAAI49kUCgYEA65JxMqRl/hTSll93",
+          "OgTv8B+fN1rc1rHCRinR7PrsxEtEZC6g90XTmQbWDWvj75u+xmKrsZqbX5By580A",
+          "awoaudZXK7kG0KDXxnUufhrT4yt4Zvtfi6U3pvMhRoK7Q3fMol05YCmFswXjoDmd",
+          "UVHXhVf3nXEc6MaraBNi7cQhGiMCgYEAyNHtQaNBkqHr6Ok+m7TLDPDlmh4hwNZq",
+          "MrfeFg3ICPqLsvgF+QKZMDPS9nkc419af2PPJLtRbMesnqXpJ6UjXJXfJrA/PO0x",
+          "oTfjQZq+rrUS+j4n3AlGeqVSAcyyeed//u/YOC6BPQnOKxYVfiJiviL9v0huLqsO",
+          "emRosb0K128CgYEAuOwOPEjdX6UM4soyF7OEfqT0IUoMjeSgst9lUXhwoG7NUy9f",
+          "YHzJ7Bh3s7V8Cr3h9m3Chfrt+Qi1is1chKo77KIbb9EhTmjUuY+HXarFplCbhYvS",
+          "pxadJ0s4VdeOFRpX4yT3Q0uVDsGSvFY97nYmjyBM2qTOotRB/cMqJ6eMrK0CgYBY",
+          "jlo1q6xq4QSK/PAi8aLo3gIh6E+yHdtO6k4BI6qmavXXwg/AMykiXHgXQGlAyve5",
+          "XWYnKINLmPHCNB+Q3/2sAlsZUHdSgrZ0BZUthPO5TxhDSc2B9oUh6G01ZfL+VtvW",
+          "rCWJANj09bH4xhBMQxWQCxYil+oeokgMKOMSHe79+QKBgHiC7Pslhb6/bATqKfN7",
+          "FXkp2lEtc3OL2P5joNz/URS1ocx7BWzPzJoFCT2lxQ5mlwIInOnyFfF9F4LDstPi",
+          "zPIBoJEbOwCK3kdcOuz7ooE+Oe1cGt9hWx53jKgkNUtVZ5lHtoRYya1wdf+Jyl81",
+          "fCqUeJ4xWJyKZu4DZ7T/fWoQ",
+          "-----END PRIVATE KEY-----"
+        ]
+      },
+      "data_ciphers":       [
+        "AES-128-CBC"
+      ],
+      "data_ciphers_fallback": "AES-128-CBC",
+      "auth": "SHA1",
+      "mss_fix": 1450,
+      "redirect_gateway": true,
+      "redirect_gateway_flags":       [
+        "def1"
+      ]
+    }
+  ]
+}
