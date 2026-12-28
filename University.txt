@@ -1,8 +1,12 @@
+#profile-title: 🧑‍💻 SADJAD University 🔥
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=1000000000; total=10737418240000000; expire=10829272882
 {
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇬🇧ss-GB",
+      "tag": "\ud83c\uddec\ud83c\udde7GB\ud83d\ude80University\U0001f393",
+      "detour": "\ud83c\uddee\ud83c\uddf7IR\ud83d\ude80University\U0001f393",
       "server": "172.99.190.64",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -10,7 +14,8 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇨🇭[openproxylist.com] ss-CH",
+      "tag": "\ud83c\udde8\ud83c\uddedCH\ud83d\ude80University\U0001f393",
+      "detour": "\ud83c\uddee\ud83c\uddf7IR\ud83d\ude80University\U0001f393",
       "server": "186.190.215.171",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -18,7 +23,8 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇺🇸[openproxylist.com] ss-US",
+      "tag": "\ud83c\uddfA\ud83c\uddf8US\ud83d\ude80University\U0001f393",
+      "detour": "\ud83c\uddee\ud83c\uddf7IR\ud83d\ude80University\U0001f393",
       "server": "38.99.82.25",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -28,7 +34,7 @@
   "endpoints":   [
     {
       "type": "openvpn-client",
-      "tag": "172.15.0.1 § 0",
+      "tag": "\ud83c\uddee\ud83c\uddf7IR\ud83d\ude80University\U0001f393",
       "server": "172.15.0.1",
       "server_port": 7003,
       "mtu": 1500,
