@@ -58,6 +58,6 @@
         "enabled": true,
         "search_noise": true
       }
-    },
+    }
   ]
 }
