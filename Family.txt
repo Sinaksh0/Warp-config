@@ -98,27 +98,6 @@
         "enabled": true,
         "search_noise": true
       }
-    },
-    {
-      "type": "warp",
-      "tag": "\ud83c\uddeb\ud83c\uddeeFI\ud83d\ude80Wireguard\uD83D\uDEE1\uFE0F",
-      "detour": "\ud83c\uddee\ud83c\uddf7IR\ud83d\ude80YourIP\uD83D\uDEE1\uFE0F",
-      "unique_identifier": "aether-257a6875b061-inner-wg",
-      "server": "",
-      "noise":       {
-        "fake_packet":         {
-          "count": "",
-          "size": "",
-          "delay": ""
-        }
-      },
-      "mode": "wg",
-      "mtu": 1280,
-      "rotate_ports": true,
-      "nat64":       {
-        "mode": "only",
-        "countries": "FI"
-      }
     }
   ]
 }
