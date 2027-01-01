@@ -6,16 +6,16 @@
       "type": "shadowsocks",
       "tag": "\ud83c\uddec\ud83c\udde7GB\ud83d\ude80University\uD83C\uDF93",
       "detour": "\ud83c\uddee\ud83c\uddf7IR\ud83d\ude80University\uD83C\uDF93",
-      "server": "172.99.190.64",
+      "server": "38.114.120.221",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "shadowsocks",
-      "tag": "\ud83c\udde8\ud83c\uddedCH\ud83d\ude80University\uD83C\uDF93",
+      "tag": "\ud83c\uddeb\ud83c\uddf7FR\ud83d\ude80University\uD83C\uDF93",
       "detour": "\ud83c\uddee\ud83c\uddf7IR\ud83d\ude80University\uD83C\uDF93",
-      "server": "186.190.215.171",
+      "server": "167.17.64.27",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
