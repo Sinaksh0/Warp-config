@@ -4,6 +4,28 @@
 {
   "outbounds": [
     {
+      "type": "vless",
+      "tag": "🇺🇸US\ud83d\ude80Direct\uD83D\uDEE1\uFE0F",
+      "server": "hcaptcha.com",
+      "server_port": 8443,
+      "uuid": "bc0119df-f0c5-5def-44b9-22fa0000001c",
+      "tls": {
+        "enabled": true,
+        "server_name": "fast-edge-724.sinaksh135.workers.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/eyJqdW5rIjoidDg0YmRFQXZ4YjUiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W10sInJlbGF5SWR4IjoyOH0=",
+        "headers": {
+          "Host": "fast-edge-724.sinaksh135.workers.dev"
+        }
+      }
+    },
+    {
       "type": "vmess",
       "tag": "\ud83c\uddfA\ud83c\uddf8US\ud83d\ude80AmirHossein\uD83D\uDEE1\uFE0F",
       "detour": "\ud83c\uddee\ud83c\uddf7IR\ud83d\ude80YourIP\uD83D\uDEE1\uFE0F",
