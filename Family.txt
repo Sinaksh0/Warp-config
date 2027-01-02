@@ -72,6 +72,14 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "\ud83c\udde9\ud83c\uddeaDE\ud83d\ude80Direct\uD83D\uDEE1\uFE0F",
+      "server": "87.107.192.122",
+      "server_port": 55353,
+      "method": "chacha20-ietf-poly1305",
+      "password": "RSbmn9hRecWPjPZf"
+    }
+    {
+      "type": "shadowsocks",
       "tag": "\ud83e\uddd1\u200d\ud83d\udcbbDEVELOPED-BY-SINA-KSH\u26a1\ufe0f",
       "server": "127.0.0.1",
       "server_port": 8080,
@@ -83,6 +91,7 @@
     {
       "type": "warp",
       "tag": "\ud83c\uddee\ud83c\uddf7IR\ud83d\ude80YourIP\uD83D\uDEE1\uFE0F",
+      "detour": "\ud83c\udde9\ud83c\uddeaDE\ud83d\ude80Direct\uD83D\uDEE1\uFE0F",
       "server": "",
       "noise":       {
         "fake_packet":         {
