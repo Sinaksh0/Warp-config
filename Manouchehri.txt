@@ -62,7 +62,7 @@
     {
       "type": "warp",
       "tag": "\ud83c\uddee\ud83c\uddf7IR\ud83d\ude80YourIP\uD83D\uDEE1\uFE0F",
-      "detour" "\ud83c\udde9\ud83c\uddeaDE\ud83d\ude80Manouchehri\uD83D\uDEE1\uFE0F",
+      "detour" "\ud83c\udde9\ud83c\uddeaDE\ud83d\ude80Direct\uD83D\uDEE1\uFE0F",
       "server": "",
       "noise":       {
         "fake_packet":         {
